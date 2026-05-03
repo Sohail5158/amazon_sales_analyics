@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Large data files (download separately)
+*.xlsx
+*.csv
+data/
+
+# Mac junk
+.DS_Store
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
